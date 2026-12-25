@@ -1,45 +1,47 @@
-# AI Delivery Cases · 企业 AI 落地案例集
+# AI Delivery Cases · Enterprise AI Implementation Portfolio
 
-> 李浩（Li Hao）· 格时图集团数字化负责人 · 广东肇庆
-> 定位：企业 AI 落地 / Forward Deployed（FDE）· ERP+AI 复合交付
+> **Li Hao** · Digital Transformation Lead, Gusto Group · Zhaoqing, Guangdong, China
+> Positioning: Enterprise AI Delivery / Forward Deployed Engineer · ERP + AI hybrid profile
 
-一个人，8 个部门，49 个 AI/数字化项目，16 项业务方实测提效。本仓库是其中 10 个代表案例的完整交付记录。
+One person, 8 departments, 49 AI/digitalization projects, 16 with measured efficiency gains verified by business teams. This repo documents 10 representative delivery cases.
+
+*[中文版 README](README.zh.md)*
 
 ---
 
-## 案例总览
+## Case Index
 
-| # | 案例 | 部门 | 量化效果 | 状态 |
-|---|------|------|---------|------|
-| 01 | [仓库零件全流程视觉留证系统](cases/01-vision-warehouse.md) | 仓储/赛事 | 扫码拍照即入库、自动打标签、全流程可追溯 | ✅ 运行中 |
-| 02 | [金蝶 ERP 选型与实施推进](cases/02-erp-implementation.md) | 全公司 | 三地多组织，选型→压价→蓝图（实施期） | 🚧 进行中 |
-| 03 | [AI 产品生图管线（赛车手册）](cases/03-ai-image-pipeline.md) | 市场部 | 3 天/张 → 1 小时/张（24 倍）| ✅ |
-| 04 | [捷凯车队官网一期](cases/04-racing-website.md) | 市场部 | 1 个月 → 一个下午（40 倍）| ✅ 已交付 |
-| 05 | [企业级中英翻译管线](cases/05-translation-pipeline.md) | 市场部 | 2 天 → 20 分钟（48 倍）| ✅ |
-| 06 | [CAD 刹车盘自动出图](cases/06-cad-automation.md) | 技术部 | 30 分钟 → 2 分钟（15 倍）| ✅ |
-| 07 | [发动机生命周期台账系统](cases/07-engine-ledger.md) | 技术部 | 纸质补录 → 现场即记，全周期追溯 | ✅ 上线 |
-| 08 | [全量产品数据爬取归档](cases/08-data-crawler.md) | 市场部 | 人工 1 周+ → 脚本当日完成 | ✅ |
-| 09 | [营销知识库 + 竞品监控](cases/09-kb-monitor.md) | 市场部 | 7 知识库 + 爬取日报自动化 | ✅ |
-| 10 | [市场部 PPT 生产线](cases/10-ppt-pipeline.md) | 市场部 | 两周 → 1 天（10 倍）| ✅ |
+| # | Case | Dept | Measured Impact | Status |
+|---|------|------|-----------------|--------|
+| 01 | [Warehouse Parts Vision System](cases/01-vision-warehouse.md) | Warehouse/Racing | Scan-photo intake, auto label printing, full lifecycle traceability | ✅ Live |
+| 02 | [Kingdee ERP Selection & Implementation](cases/02-erp-implementation.md) | Company-wide | Multi-site, selection → negotiation → blueprint (in progress) | 🚧 Ongoing |
+| 03 | [AI Image Generation Pipeline](cases/03-ai-image-pipeline.md) | Marketing | 3 days → 1 hour per image (**24×**) | ✅ |
+| 04 | [Racing Team Official Website](cases/04-racing-website.md) | Marketing | 1 month → one afternoon (**40×**) | ✅ Delivered |
+| 05 | [Enterprise EN/ZH Translation Pipeline](cases/05-translation-pipeline.md) | Marketing | 2 days → 20 minutes (**48×**) | ✅ |
+| 06 | [CAD Brake Disc Auto-Drawing](cases/06-cad-automation.md) | Engineering | 30 min → 2 min per drawing (**15×**) | ✅ |
+| 07 | [Engine Lifecycle Ledger](cases/07-engine-ledger.md) | Engineering | Paper-based → real-time field recording | ✅ Live |
+| 08 | [Product Data Crawling & Archiving](cases/08-data-crawler.md) | Marketing | 1+ week manual → same-day scripted | ✅ |
+| 09 | [Marketing Knowledge Base + Competitor Monitor](cases/09-kb-monitor.md) | Marketing | 7 KBs + automated crawler daily reports | ✅ |
+| 10 | [Marketing PPT Production Line](cases/10-ppt-pipeline.md) | Marketing | 2 weeks → 1 day per deck (**10×**) | ✅ |
 
-## 全景数据（本人评估口径）
+## Portfolio at a Glance (self-assessed)
 
-- **49 个项目 / 8 个部门**：已完成 34、进行中 3、搁浅 5、作废 4、规划中 3
-- **16 项与效率直接相关**，其中 8 项有业务方实测耗时数据
-- 覆盖：市场 19、技术 10、赛事 8、IT/数字化 6、销售 3、仓储 2、财务 1
+- **49 projects / 8 departments**: 34 completed · 3 in progress · 5 paused · 4 retired · 3 planned
+- **16 efficiency-related projects**, 8 with measured time data verified by business teams
+- Coverage: Marketing 19 · Engineering 10 · Racing Ops 8 · IT/Digital 6 · Sales 3 · Warehouse 2 · Finance 1
 
-## 技术栈
+## Tech Stack
 
-Python（Flask/aiohttp）· SQLite · 大模型 API（DeepSeek/火山方舟）· RAG/知识库 · Agent 编排（MCP）· AutoCAD 自动化 · 爬虫 · 多模态（视觉识别+语音转写+TTS）· Web（Next.js/原生 JS）
+Python (Flask/aiohttp) · SQLite · LLM APIs (DeepSeek/Volcengine Ark) · RAG & knowledge bases · Agent orchestration (MCP) · AutoCAD automation · Web crawlers · Multimodal (vision OCR, speech-to-text, TTS) · Web (Next.js/vanilla JS)
 
-## 代码样例
+## Code Samples
 
-- [code/local_ai_chat.py](code/local_ai_chat.py) — 零依赖本地 AI 聊天服务（Ollama 接入，数据不出内网），60 行核心
-- 更多项目代码按需开放（涉及公司数据体系，脱敏后逐步放出）
+- [code/local_ai_chat.py](code/local_ai_chat.py) — zero-dependency local AI chat service (Ollama, data stays on-prem), ~60-line core
+- More project code released incrementally after desensitization (company data schema involved)
 
-## 关于我
+## About Me
 
-- 制造业企业数字化负责人：一人承担 ERP、IT 运维、AI 落地三条线，直接向总经理汇报
-- 金蝶云星空 ERP 项目：从选型、报价谈判到蓝图设计全程主导（三地多组织，实施中）
-- 软考高级（信息系统项目管理师，2026-11 已考）、MBA 在读
-- 擅长：把 AI 从"概念"变成"业务部门每天在用的工具"，并用实测数据证明效果
+- Digitalization lead at a manufacturing company (racing parts distribution + TCR racing team): single-handedly running ERP, IT operations, and AI adoption across 3 lines, reporting directly to GM
+- Kingdee Cloud Galaxy ERP: led selection, price negotiation (30%+ savings), and blueprint design for a 3-site multi-org deployment (in progress)
+- Senior System Architect cert (China, exam taken 2026-11), MBA candidate
+- Strength: turning AI from "concept" into "tools business teams actually use every day", proven by measured data
